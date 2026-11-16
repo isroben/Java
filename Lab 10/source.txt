@@ -1,0 +1,4 @@
+Hello World!
+Welcome to Java Programming.
+This is an example of copying file contents using Byte Stream Classes.
+File handling in Java is easy.
