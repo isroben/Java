@@ -40,8 +40,16 @@ public class Q5 {
             fop.close();
 
             System.out.println("Object written successfully in File.");
+
+            FileInputStream fip = new FileInputStream("persons.txt");
+            ObjectInputStream ois = new ObjectInputStream(fip);
+
+            while(true){
+                Employee s = (Employee) ois.readObject();
+                s.displayDetails();
+            }
         }
-        catch (IOException e) {
+        catch (IOException | ClassNotFoundException e) {
             System.out.println("Error Occured: " + e);
         }
     }
