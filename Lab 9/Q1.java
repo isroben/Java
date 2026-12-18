@@ -9,7 +9,7 @@ public class Q1{
         catch (ArithmeticException e) {
             System.out.println("ArithmeticException: "+ e);
         }
-
+        
         // ArrayIndexOutOfBoundsException
         try{
             int arr[] = {10, 20, 30};
