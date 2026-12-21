@@ -13,8 +13,7 @@ class Circle{
 
     void findCricumference(){
         double c = 2 * (3.14 * radius);
-            System.out.println("\nCircumference of Circle: " + c);
-;
+        System.out.println("\nCircumference of Circle: " + c);
     }
 }
 
