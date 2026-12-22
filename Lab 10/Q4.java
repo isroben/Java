@@ -1,7 +1,7 @@
 import java.io.*;
 import java.util.Scanner;
 
-class Q3{
+public class Q4{
     public static void main(String[] args) {
         try{
             Scanner sc = new Scanner(System.in);
