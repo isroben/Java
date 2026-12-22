@@ -13,24 +13,24 @@ public class Q2 {
         char[] st3 = new char[2];
         st1.getChars(1, 3, st3, 0);
 
-        System.out.println("Extracted characters in range:");
+        System.out.println("\nExtracted characters in range:");
 
         for (char chr : st3) {
-            System.out.println(chr);
+            System.out.print(chr + ", ");
         }
 
         // Converting String into character array
         char[] st4 = st2.toCharArray();
 
-        System.out.println("Character array:");
+        System.out.println("\nCharacter array:");
 
         for (char chArr : st4) {
-            System.out.println(chArr);
+            System.out.print(chArr + ", ");
         }
 
         // String Comparasion function
         if(st1.equals(st2)){
-            System.out.println("Strings are same.");
+            System.out.println("\nStrings are same.");
         }
         else{
             System.out.println("Strings are different.");
