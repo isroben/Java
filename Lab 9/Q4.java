@@ -3,8 +3,9 @@ class EvenNumber implements Runnable{
         System.out.println("Even Numbers.");
 
         for(int i=100; i<=200; i+=2){
-            System.out.println(i);
+            System.out.println(i + " ");
         }
+        System.out.println();
     }
 }
 
@@ -13,8 +14,9 @@ class OddNumber extends Thread{
         System.out.println("Odd Numbers: ");
 
         for(int i=100+1; i<=200; i+=2){
-            System.out.println(i);
+            System.out.print(i + " ");
         }
+        System.out.println();
     }
 }
 
