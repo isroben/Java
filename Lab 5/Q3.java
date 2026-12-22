@@ -15,7 +15,7 @@ public class Q3{
 
         System.out.println("Sorted Array: \n");
         for(int i: arr){
-            System.out.println(i);
+            System.out.print(i + " ");
         }
     }
 }
