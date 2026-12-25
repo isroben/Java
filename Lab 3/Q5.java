@@ -12,25 +12,25 @@ public class Q5{
 
         char c = sc.next().charAt(0);
 
-        if(c == '+'){
+        switch(c){
+            case '+':
             System.out.println("Addition b/w a and b: "+ (a + b));
-        }
-        else if(c == '-'){
-            System.out.println("Difference b/w a and b: "+ (a - b));
-        }
-        else if(c == '*'){
-            System.out.println("Product of a and b: "+ (a * b));
-        }
-        else if(c == '/'){
-            System.out.println("Ratio of a and b: "+ (a / b));
-        }
-        else if(c == '%'){
-            System.out.println("Modulo of a and b: "+ (a % b));
-        }
-        else{
-            System.out.println("Invalid Operator!");  
-        }
+            break;
 
-        
+            case '-':
+            System.out.println("Difference b/w a and b: "+ (a - b));
+
+            case '*':
+            System.out.println("Product of a and b: "+ (a * b));
+
+            case '/':
+            System.out.println("Ratio of a and b: "+ (a / b));
+
+            case '%':
+            System.out.println("Modulo of a and b: "+ (a % b));
+
+            detault:
+            System.out.println("Invalid Operator!");
+        }
     }
 }
