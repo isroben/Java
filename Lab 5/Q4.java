@@ -17,7 +17,7 @@ public class Q4{
             for(int q=0; q<3; q++){
                 System.out.println(C[p][q]);
             }
-            System.out.println();
+            // System.out.println();
         }
 
 
