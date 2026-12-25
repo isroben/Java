@@ -1,4 +1,4 @@
-class Q2 {
+public class Q2 {
 
     // Call by Value
     static void callByValue(int x) {
