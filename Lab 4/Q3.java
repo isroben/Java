@@ -9,8 +9,9 @@ public class Q3{
 
         int temp = num;
 
+        int digits = String.valueOf(num).length();
         for(int i=0; temp>0 ; i++){
-            newNum += (temp % 10) * (10) (3-i);
+            newNum += Math.pow((temp % 10), digits);
             temp /= 10;
         }
 
